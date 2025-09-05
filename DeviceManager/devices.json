@@ -1,0 +1,11 @@
+[
+  {
+    "DeviceId": "CBin01",
+    "Port": "COM6",
+    "Baud": 19200,
+    "Parity": "None",
+    "StopBits": "One",
+    "Protocol": "CustomBinary",
+    "PollMs": 400
+  }
+]

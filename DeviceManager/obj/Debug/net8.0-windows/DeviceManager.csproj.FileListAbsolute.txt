@@ -1,0 +1,5 @@
+C:\Users\niaci\source\repos\DeviceManager\DeviceManager\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\niaci\source\repos\DeviceManager\DeviceManager\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\niaci\source\repos\DeviceManager\DeviceManager\obj\Debug\net8.0-windows\DeviceManager_MarkupCompile.cache
+C:\Users\niaci\source\repos\DeviceManager\DeviceManager\obj\Debug\net8.0-windows\DeviceManager_MarkupCompile.lref
+C:\Users\niaci\source\repos\DeviceManager\DeviceManager\obj\Debug\net8.0-windows\DeviceManager.csproj.AssemblyReference.cache
